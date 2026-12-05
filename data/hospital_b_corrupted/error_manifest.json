@@ -1,0 +1,39 @@
+{
+  "injected": [
+    {
+      "id": "D01",
+      "source": "dossier_patient.db",
+      "ref": "DOS0001"
+    },
+    {
+      "id": "D01",
+      "source": "dossier_patient.db",
+      "ref": "DOS0002"
+    },
+    {
+      "id": "D01",
+      "source": "dossier_patient.db",
+      "ref": "DOS0003"
+    },
+    {
+      "id": "D02",
+      "source": "biologie.csv",
+      "count": 4
+    },
+    {
+      "id": "D04",
+      "source": "biologie.csv",
+      "row": 0
+    },
+    {
+      "id": "S02",
+      "source": "biologie.csv",
+      "row": 2
+    },
+    {
+      "id": "S03",
+      "source": "patients_portable.json",
+      "count": 3
+    }
+  ]
+}

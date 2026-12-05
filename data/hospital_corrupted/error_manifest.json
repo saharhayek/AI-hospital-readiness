@@ -1,0 +1,31 @@
+{
+  "injected": [
+    {
+      "id": "D01",
+      "source": "legacy_ehr.db",
+      "patient": "40d21d8c-1b90-731e-ff08-b28e2da96950",
+      "field": "GENDER"
+    },
+    {
+      "id": "D01",
+      "source": "legacy_ehr.db",
+      "patient": "5be8161e-cfc3-295b-adf7-ece4d0a5d035",
+      "field": "GENDER"
+    },
+    {
+      "id": "D02",
+      "source": "lab_results.csv",
+      "count": 3
+    },
+    {
+      "id": "D04",
+      "source": "lab_results.csv",
+      "row": 0
+    },
+    {
+      "id": "S03",
+      "source": "patient_records.json",
+      "count": 3
+    }
+  ]
+}

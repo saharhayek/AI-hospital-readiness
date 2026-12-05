@@ -1,0 +1,7 @@
+[theme]
+# AIRS green; white text on it passes WCAG AA contrast (5:1)
+base = "light"
+primaryColor = "#15803d"
+textColor = "#0f172a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f9"

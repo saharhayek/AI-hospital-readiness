@@ -1,0 +1,23 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "Créatinine",
+        "display": "Créatinine"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/DOS0004"
+  },
+  "effectiveDateTime": "2026-01-25",
+  "valueQuantity": {
+    "value": 139.21,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "resourceType": "Patient",
+  "id": "DOS0006",
+  "name": [
+    {
+      "family": "Gay",
+      "given": [
+        "Astrid"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1945-07-06"
+}

@@ -1,0 +1,23 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "Hémoglobine",
+        "display": "Hémoglobine"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/DOS0001"
+  },
+  "effectiveDateTime": "2026-02-10",
+  "valueQuantity": {
+    "value": 123.99,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  }
+}

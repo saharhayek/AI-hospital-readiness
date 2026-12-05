@@ -1,0 +1,14 @@
+{
+  "resourceType": "Patient",
+  "id": "DOS0002",
+  "name": [
+    {
+      "family": "Gilles",
+      "given": [
+        "Benoît"
+      ]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1945-10-13"
+}

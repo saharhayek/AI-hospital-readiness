@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/sample/*.csv
+!data/sample/patients_tiny.csv
+data/workspace/
+data/backups/
+data/review_queue.json

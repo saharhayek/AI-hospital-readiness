@@ -1,0 +1,23 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "Glycémie",
+        "display": "Glycémie"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/DOS0003"
+  },
+  "effectiveDateTime": "2026-08-01",
+  "valueQuantity": {
+    "value": 186.69,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  }
+}

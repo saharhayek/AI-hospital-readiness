@@ -1,0 +1,32 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	ingest(ingest)
+	legacy(legacy)
+	data(data)
+	std(std)
+	halt_check(halt_check)
+	review(review<hr/><small><em>__interrupt = before</em></small>)
+	retry(retry)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> ingest;
+	data -. &nbsp;halt&nbsp; .-> retry;
+	data -.-> review;
+	data -.-> std;
+	halt_check -.-> data;
+	halt_check -. &nbsp;halt&nbsp; .-> retry;
+	halt_check -.-> review;
+	ingest --> legacy;
+	legacy --> halt_check;
+	retry -. &nbsp;end&nbsp; .-> __end__;
+	retry -. &nbsp;retry&nbsp; .-> legacy;
+	std -. &nbsp;halt&nbsp; .-> retry;
+	std -.-> review;
+	review --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

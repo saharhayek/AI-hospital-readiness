@@ -1,0 +1,23 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "Cholestérol",
+        "display": "Cholestérol"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/DOS0006"
+  },
+  "effectiveDateTime": "2026-10-29",
+  "valueQuantity": {
+    "value": 183.4,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  }
+}

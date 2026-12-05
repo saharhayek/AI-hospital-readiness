@@ -1,0 +1,62 @@
+[
+  {
+    "ref": "DOS0001",
+    "nom_complet": "Henri Breton",
+    "ne_le": "1989-08-29",
+    "sexe": "F"
+  },
+  {
+    "ref": "DOS0002",
+    "nom_complet": "Benoît Gilles",
+    "ne_le": "1945-10-13",
+    "sexe": "H"
+  },
+  {
+    "ref": "DOS0003",
+    "nom_complet": "Étienne Regnier",
+    "ne_le": "1985-09-11",
+    "sexe": "F"
+  },
+  {
+    "ref": "DOS0004",
+    "nom_complet": "Bertrand Guillon",
+    "ne_le": "26/12/2004",
+    "sexe": "H"
+  },
+  {
+    "ref": "DOS0005",
+    "nom_complet": "Auguste Benoit",
+    "ne_le": "16/08/1947",
+    "sexe": "H"
+  },
+  {
+    "ref": "DOS0006",
+    "nom_complet": "Astrid Gay",
+    "ne_le": "07/06/1945",
+    "sexe": "H"
+  },
+  {
+    "ref": "DOS0007",
+    "nom_complet": "Éric Guillot",
+    "ne_le": "13/09/1993",
+    "sexe": "F"
+  },
+  {
+    "ref": "DOS0008",
+    "nom_complet": "Valérie Lopez",
+    "ne_le": "10/10/1952",
+    "sexe": "H"
+  },
+  {
+    "ref": "DOS0009",
+    "nom_complet": "Louise Hubert",
+    "ne_le": "06/05/1944",
+    "sexe": "H"
+  },
+  {
+    "ref": "DOS0010",
+    "nom_complet": "Isabelle Verdier",
+    "ne_le": "30/11/1989",
+    "sexe": "H"
+  }
+]
