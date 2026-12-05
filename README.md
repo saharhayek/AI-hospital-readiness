@@ -6,19 +6,9 @@
 
 ## Why this matters
 
-Hospitals can't deploy AI on data they can't open, trust, or line up with FHIR. Readiness assessments today are PowerPoint decks. AIRS gives you a reproducible number, evidence for every finding, and a transformed dataset you can hand to a downstream pipeline — all running locally on synthetic data so you never touch PHI.
+Hospitals can't deploy AI on data they can't open, trust, or line up with FHIR. Readiness assessments today are PowerPoint decks. AIRS gives you a reproducible number, evidence for every finding, and a transformed dataset you can hand to a downstream pipeline, all running locally on synthetic data so you never touch PHI.
 
-## Quick start — Docker (preferred)
-
-```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/AIRS.git
-cd AIRS
-docker compose up --build
-```
-
-Open http://localhost:8501. First boot pulls a 2 GB local model; later boots are instant.
-
-## Quick start — local Python
+## Quick start
 
 ```powershell
 py -3.12 -m venv .venv
@@ -54,12 +44,12 @@ Orchestrator (LangGraph)
 Readiness + coverage score -> Streamlit UI -> FHIR R4 output
 ```
 
-- **Legacy System Agent** — inventories sources, checks accessibility, inspects schemas, identifies relationships, tests extraction.
-- **Data Readiness Agent** — completeness, duplicates, validity, consistency, metadata.
-- **Standardization and FHIR Agent** — normalizes dates and units (UCUM), generates FHIR R4 `Patient`, `Observation`, `DocumentReference`, validates with `fhir.resources`.
-- **Orchestrator** — LangGraph state graph with conditional edges, retries, and a human-in-the-loop interrupt.
-- **Scoring** — Readiness = passed / assessed. Coverage = assessed / applicable. Two numbers so a clean one-file upload can never pretend to be a whole hospital.
-- **LLM (optional)** — Ollama with `llama3.2:3b`, used only for plain-English explanations, fix ranking, and column-mapping suggestions. Every LLM output is JSON-schema-validated and re-checked by Python before it influences a finding. Scoring stays deterministic.
+- **Legacy System Agent**: inventories sources, checks accessibility, inspects schemas, identifies relationships, tests extraction.
+- **Data Readiness Agent**: completeness, duplicates, validity, consistency, metadata.
+- **Standardization and FHIR Agent**: normalizes dates and units (UCUM), generates FHIR R4 `Patient`, `Observation`, `DocumentReference`, validates with `fhir.resources`.
+- **Orchestrator**: LangGraph state graph with conditional edges, retries, and a human-in-the-loop interrupt.
+- **Scoring**: Readiness = passed / assessed. Coverage = assessed / applicable. Two numbers so a clean one-file upload can never pretend to be a whole hospital.
+- **LLM (optional)**: Ollama with `llama3.2:3b`, used only for plain-English explanations, fix ranking, and column-mapping suggestions. Every LLM output is JSON-schema-validated and re-checked by Python before it influences a finding. Scoring stays deterministic.
 
 ## Requirements registry
 
@@ -83,8 +73,6 @@ Readiness + coverage score -> Streamlit UI -> FHIR R4 output
 ```
 AIRS/
 ├── app.py                       # Streamlit UI (wizard-style)
-├── Dockerfile
-├── docker-compose.yml
 ├── requirements.txt
 ├── scripts/
 │   ├── build_hospital.py        # Synthea -> mini hospital
@@ -120,9 +108,9 @@ AIRS accepts CSV, SQLite, JSON, and text-based PDF. Drop your files in a folder,
 
 AIRS ships with a three-architecture benchmark comparing:
 
-- **A** — rule-based only, no LLM
-- **B** — single LLM agent with all tools
-- **C** — three specialized agents (this project)
+- **A**: rule-based only, no LLM
+- **B**: single LLM agent with all tools
+- **C**: three specialized agents (this project)
 
 on two synthetic hospitals, scored against a hidden ground-truth error manifest. Run it:
 
@@ -135,7 +123,7 @@ Results land in `benchmarks/report.md`.
 
 ## Tech stack
 
-Python 3.12, pandas, Pydantic, fhir.resources, LangGraph, Ollama (`llama3.2:3b`), Streamlit, Plotly, PyMuPDF, Docker.
+Python 3.12, pandas, Pydantic, fhir.resources, LangGraph, Ollama (`llama3.2:3b`), Streamlit, Plotly, PyMuPDF.
 
 ## Limitations
 
@@ -157,7 +145,7 @@ Python 3.12, pandas, Pydantic, fhir.resources, LangGraph, Ollama (`llama3.2:3b`)
 
 ## License
 
-MIT — see `LICENSE`.
+MIT, see `LICENSE`.
 
 ## Citation
 
